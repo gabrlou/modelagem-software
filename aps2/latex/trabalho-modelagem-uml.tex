@@ -680,7 +680,7 @@ Cada pacote tem uma cor: \textbf{azul} para o Frontend, \textbf{verde} para o Ba
 
 \begin{itemize}
 \setlength{\itemsep}{0.4em}
-\item \textbf{Arquitetura em camadas, com cinco pacotes:} Frontend, Backend, Integrações, Dados e Serviços Externos. Cada pacote tem uma responsabilidade, e as dependências seguem em um só sentido, da interface para os dados.
+\item \textbf{Arquitetura em camadas, com cinco pacotes:} Frontend, Backend, Integrações, Dados e Serviços Externos. Cada pacote tem uma responsabilidade, e as dependências seguem, em geral, da interface para os dados. A única chamada no sentido contrário é o aviso de pagamento confirmado, que o adaptador de pagamento repassa ao Pedidos.
 \item \textbf{Adaptadores isolam os serviços externos:} gateway de pagamento, serviço de frete e serviço de e-mail têm, cada um, a sua forma de uso. O Backend conhece só a interface do adaptador, então trocar de serviço muda apenas o adaptador.
 \item \textbf{A API é o único ponto de entrada:} toda solicitação do Frontend passa por ela, pela porta HTTPS. Assim, segurança e controle de perfil ficam em um lugar só.
 \item \textbf{O retorno do pagamento entra por uma porta de \emph{webhook}:} o gateway chama \texttt{IConfirmacao} no adaptador de pagamento, e o adaptador repassa o aviso ao \emph{Pedidos} por \texttt{IPedidos}, que marca o pedido como pago.
