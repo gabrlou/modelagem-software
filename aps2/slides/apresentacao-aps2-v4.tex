@@ -395,15 +395,15 @@
 \begin{frame}[plain]\begin{tela}
   \fundo{2.4}{ESPECIFICAÇÃO · CU-01 · CU-02}{Navegar no catálogo e montar o carrinho}
     {Os casos de entrada do Visitante (Tabelas 4 e 5)}
-  \fill[white] \pto{25}{64} rectangle \pto{275}{237};
-  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{275}{237};
+  \fill[white] \pto{25}{64} rectangle \pto{277}{237};
+  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{277}{237};
   \filldraw[fill=black!4,draw=black!55,line width=0.5pt] \pto{66}{69} rectangle \pto{237}{227};
   \node[inner sep=0pt] at \pto{151}{76} {\fontsize{5.4pt}{6pt}\selectfont\bfseries Site de Loja de Eletrônicos};
-  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1, com todos os relacionamentos dos casos em destaque};
-  \fill[white] \pto{233}{65} rectangle \pto{274}{107.40561622464898}; \draw[Borda,line width=0.4pt] \pto{233}{65} rectangle \pto{274}{107.40561622464898};
-  \node[anchor=north west,inner sep=0pt] at \pto{236}{67} {\includegraphics[width=36pt]{CU_CasosDeUso.pdf}};
-  \draw[Destaque!85!red,line width=0.8pt] \pto{237.24277869631192}{68.15761379430333} rectangle \pto{256.9202157307308}{91.98196992705489};
-  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{254.0}{100.40561622464898} {Figura 1};
+  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1. Em cinza, os relacionamentos com elementos fora do recorte};
+  \fill[white] \pto{241}{65} rectangle \pto{276}{102.0046801872075}; \draw[Borda,line width=0.4pt] \pto{241}{65} rectangle \pto{276}{102.0046801872075};
+  \node[anchor=north west,inner sep=0pt] at \pto{244}{67} {\includegraphics[width=30pt]{CU_CasosDeUso.pdf}};
+  \draw[Destaque!85!red,line width=0.8pt] \pto{245.03564891359326}{67.96467816191945} rectangle \pto{261.4335131089423}{87.81830827254575};
+  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{259.0}{95.0046801872075} {Figura 1};
   \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a0) at \pto{45}{114} {};
   \draw[line width=0.5pt] \pto{45}{107} circle (2.6pt) \pto{45}{109.6} -- \pto{45}{117} \pto{40}{112.2} -- \pto{50}{112.2} \pto{41}{123} -- \pto{45}{117} -- \pto{49}{123};
   \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{45}{125} {Visitante};
@@ -413,6 +413,8 @@
   \node[ellipse,draw=Destaque!85!red,line width=1.4pt,fill=casoP,minimum width=58pt,minimum height=26pt,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.9pt}{5.6pt}\selectfont] (n01) at \pto{101}{109} {CU-01\\ Navegar no Catálogo};
   \node[ellipse,draw=black!75,line width=0.5pt,fill=casoA,minimum width=58pt,minimum height=26pt,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.9pt}{5.6pt}\selectfont] (n07) at \pto{205}{109} {CU-07\\ Filtrar / Buscar\\ Produtos};
   \node[ellipse,draw=Destaque!85!red,line width=1.4pt,fill=casoP,minimum width=58pt,minimum height=26pt,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.9pt}{5.6pt}\selectfont] (n02) at \pto{101}{179} {CU-02\\ Gerenciar Carrinho};
+  \node[anchor=north west,inner sep=0pt,align=flush left,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=52pt] at \pto{36}{139} {+ ligado a CU-12};
+  \node[anchor=north west,inner sep=0pt,align=flush left,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=52pt] at \pto{36}{211} {+ ligado a CU-03, CU-04};
   \draw[line width=0.5pt] \pto{37}{186} -- \pto{31}{186} -- \pto{31}{114} -- \pto{32}{114};
   \draw[line width=0.5pt] \pto{32}{111} -- \pto{38}{114} -- \pto{32}{117} -- cycle;
   \draw[line width=0.5pt] (a0) -- (n01);
@@ -420,11 +422,11 @@
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n07) -- node[midway,fill=black!4,inner sep=0.8pt] (e0701) {\fontsize{4.8pt}{5pt}\selectfont \ext} (n01);
   \node[draw=black!70,fill=white,line width=0.4pt,inner sep=2pt,align=left,font=\fonteTela\fontsize{4.6pt}{5.2pt}\selectfont] (c07) at \pto{153}{146} {\{condição: aplica\\ filtro ou busca\}};
   \draw[dashed,line width=0.4pt] (c07) -- (e0701);
-  \pcu{283}{64.0}{146}{80.8}{Principal}{CU-01 Navegar no Catálogo}
+  \pcu{285}{64.0}{144}{80.8}{Principal}{CU-01 Navegar no Catálogo}
     {\textbf{Ator:} Visitante. \textbf{Pré:} nenhuma.}
     {1. Acessa o catálogo.\par 2. Sistema lista os produtos ativos.\par 3. Abre um produto.\par 4. Sistema mostra detalhes e estoque.}
     {\textbf{A1} Filtro ou busca: CU-07.\par \textbf{A2} Sem resultado: limpar filtros.}
-  \pcu{283}{148.8}{146}{88.2}{Principal}{CU-02 Gerenciar Carrinho}
+  \pcu{285}{148.8}{144}{88.2}{Principal}{CU-02 Gerenciar Carrinho}
     {\textbf{Atores:} Visitante e Cliente. \textbf{Pré:} há estoque.}
     {1. Adiciona produto e quantidade.\par 2. Sistema confere o estoque.\par 3. Atualiza carrinho e subtotal.\par 4. Altera ou remove itens.\par 5. Segue para o CU-03.}
     {\textbf{A1} Ao entrar, itens vão para a conta.\par \textbf{E1 · E2} Acima do estoque; item indisponível.}
@@ -434,15 +436,15 @@
 \begin{frame}[plain]\begin{tela}
   \fundo{2.4}{ESPECIFICAÇÃO · CU-03}{CU-03: só existe pedido com frete e pagamento}
     {Inclui o CU-09, o CU-10 e o CU-11 (Tabela 6)}
-  \fill[white] \pto{25}{64} rectangle \pto{275}{237};
-  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{275}{237};
+  \fill[white] \pto{25}{64} rectangle \pto{277}{237};
+  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{277}{237};
   \filldraw[fill=black!4,draw=black!55,line width=0.5pt] \pto{66}{69} rectangle \pto{237}{227};
   \node[inner sep=0pt] at \pto{151}{76} {\fontsize{5.4pt}{6pt}\selectfont\bfseries Site de Loja de Eletrônicos};
-  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1, com todos os relacionamentos dos casos em destaque};
-  \fill[white] \pto{233}{65} rectangle \pto{274}{107.40561622464898}; \draw[Borda,line width=0.4pt] \pto{233}{65} rectangle \pto{274}{107.40561622464898};
-  \node[anchor=north west,inner sep=0pt] at \pto{236}{67} {\includegraphics[width=36pt]{CU_CasosDeUso.pdf}};
-  \draw[Destaque!85!red,line width=0.8pt] \pto{237.24277869631192}{83.62450124213875} rectangle \pto{270.3696830766746}{98.48254581092775};
-  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{254.0}{100.40561622464898} {Figura 1};
+  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1. Em cinza, os relacionamentos com elementos fora do recorte};
+  \fill[white] \pto{241}{65} rectangle \pto{276}{102.0046801872075}; \draw[Borda,line width=0.4pt] \pto{241}{65} rectangle \pto{276}{102.0046801872075};
+  \node[anchor=north west,inner sep=0pt] at \pto{244}{67} {\includegraphics[width=30pt]{CU_CasosDeUso.pdf}};
+  \draw[Destaque!85!red,line width=0.8pt] \pto{245.03564891359326}{80.85375103511562} rectangle \pto{272.64140256389555}{93.2354548424398};
+  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{259.0}{95.0046801872075} {Figura 1};
   \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a0) at \pto{45}{150} {};
   \draw[line width=0.5pt] \pto{45}{143} circle (2.6pt) \pto{45}{145.6} -- \pto{45}{153} \pto{40}{148.2} -- \pto{50}{148.2} \pto{41}{159} -- \pto{45}{153} -- \pto{49}{159};
   \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{45}{161} {Cliente};
@@ -456,13 +458,16 @@
   \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a6) at \pto{257}{198} {};
   \draw[line width=0.5pt] \pto{257}{191} circle (2.6pt) \pto{257}{193.6} -- \pto{257}{201} \pto{252}{196.2} -- \pto{262}{196.2} \pto{253}{207} -- \pto{257}{201} -- \pto{261}{207};
   \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{257}{209} {Gateway de\\ Pagamento\\ \guillemotleft sistema\guillemotright};
+  \node[anchor=north west,inner sep=0pt,align=flush left,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=52pt] at \pto{36}{175} {+ herda de Visitante\\ + ligado a CU-04};
+  \node[anchor=north,inner sep=0pt,align=center,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=70pt] at \pto{205}{117} {+ incluído por CU-04, CU-05, CU-06};
+  \node[anchor=north east,inner sep=0pt,align=flush right,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=44pt] at \pto{275}{223} {+ ligado a CU-08};
   \draw[line width=0.5pt] (a0) -- (n03);
   \draw[line width=0.5pt] (a6) -- (n11);
   \draw[line width=0.5pt] (a5) -- (n10);
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n03) -- node[midway,fill=black!4,inner sep=0.8pt] (e0309) {\fontsize{4.8pt}{5pt}\selectfont \inc} (n09);
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n03) -- node[midway,fill=black!4,inner sep=0.8pt] (e0310) {\fontsize{4.8pt}{5pt}\selectfont \inc} (n10);
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n03) -- node[midway,fill=black!4,inner sep=0.8pt] (e0311) {\fontsize{4.8pt}{5pt}\selectfont \inc} (n11);
-  \pcu{283}{64.0}{146}{173.0}{Principal}{CU-03 Finalizar Pedido}
+  \pcu{285}{64.0}{144}{173.0}{Principal}{CU-03 Finalizar Pedido}
     {\textbf{Ator:} Cliente. \textbf{Pré:} carrinho com itens.}
     {1. Autentica-se (CU-09).\par 2. Informa o endereço.\par 3. Sistema busca o frete (CU-10).\par 4. Escolhe o frete.\par 5. Escolhe o pagamento.\par 6. Confirma o resumo.\par 7. Sistema reserva estoque e cria o pedido.\par 8. Cobrança no gateway (CU-11).\par 9. Pedido pago.}
     {\textbf{A1} Pix ou boleto aguardam confirmação.\par \textbf{E1} Recusado: outra forma.\par \textbf{E2} Sem estoque: ajusta.\par \textbf{E3} Sem frete: não avança.}
@@ -472,15 +477,15 @@
 \begin{frame}[plain]\begin{tela}
   \fundo{2.4}{ESPECIFICAÇÃO · CU-04 · CU-05}{Consultar pedidos e gerenciar produtos}
     {O Cliente acompanha os pedidos; o Administrador cuida do catálogo (Tabelas 7 e 8)}
-  \fill[white] \pto{25}{64} rectangle \pto{275}{237};
-  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{275}{237};
+  \fill[white] \pto{25}{64} rectangle \pto{277}{237};
+  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{277}{237};
   \filldraw[fill=black!4,draw=black!55,line width=0.5pt] \pto{66}{69} rectangle \pto{237}{227};
   \node[inner sep=0pt] at \pto{151}{76} {\fontsize{5.4pt}{6pt}\selectfont\bfseries Site de Loja de Eletrônicos};
-  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1, com todos os relacionamentos dos casos em destaque};
-  \fill[white] \pto{233}{65} rectangle \pto{274}{107.40561622464898}; \draw[Borda,line width=0.4pt] \pto{233}{65} rectangle \pto{274}{107.40561622464898};
-  \node[anchor=north west,inner sep=0pt] at \pto{236}{67} {\includegraphics[width=36pt]{CU_CasosDeUso.pdf}};
-  \draw[Destaque!85!red,line width=0.8pt] \pto{237.24277869631192}{81.94331782389577} rectangle \pto{265.88652729469334}{91.98196992705489};
-  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{254.0}{100.40561622464898} {Figura 1};
+  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1. Em cinza, os relacionamentos com elementos fora do recorte};
+  \fill[white] \pto{241}{65} rectangle \pto{276}{102.0046801872075}; \draw[Borda,line width=0.4pt] \pto{241}{65} rectangle \pto{276}{102.0046801872075};
+  \node[anchor=north west,inner sep=0pt] at \pto{244}{67} {\includegraphics[width=30pt]{CU_CasosDeUso.pdf}};
+  \draw[Destaque!85!red,line width=0.8pt] \pto{245.03564891359326}{79.45276485324648} rectangle \pto{268.90543941224445}{87.81830827254575};
+  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{259.0}{95.0046801872075} {Figura 1};
   \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a0) at \pto{45}{109} {};
   \draw[line width=0.5pt] \pto{45}{102} circle (2.6pt) \pto{45}{104.6} -- \pto{45}{112} \pto{40}{107.2} -- \pto{50}{107.2} \pto{41}{118} -- \pto{45}{112} -- \pto{49}{118};
   \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{45}{120} {Administrador};
@@ -491,6 +496,10 @@
   \node[ellipse,draw=Destaque!85!red,line width=1.4pt,fill=casoP,minimum width=58pt,minimum height=26pt,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.9pt}{5.6pt}\selectfont] (n04) at \pto{101}{182} {CU-04\\ Consultar Pedidos};
   \node[ellipse,draw=black!75,line width=0.5pt,fill=casoA,minimum width=58pt,minimum height=26pt,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.9pt}{5.6pt}\selectfont] (n09) at \pto{205}{119} {CU-09\\ Autenticar Usuário};
   \node[ellipse,draw=black!75,line width=0.5pt,fill=casoA,minimum width=58pt,minimum height=26pt,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.9pt}{5.6pt}\selectfont] (n08) at \pto{205}{182} {CU-08\\ Cancelar Pedido};
+  \node[anchor=north west,inner sep=0pt,align=flush left,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=52pt] at \pto{36}{134} {+ ligado a CU-06};
+  \node[anchor=north west,inner sep=0pt,align=flush left,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=52pt] at \pto{36}{207} {+ herda de Visitante\\ + ligado a CU-03};
+  \node[anchor=north,inner sep=0pt,align=center,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=70pt] at \pto{205}{134} {+ incluído por CU-03, CU-06};
+  \node[anchor=north,inner sep=0pt,align=center,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=70pt] at \pto{205}{197} {+ ligado a Gateway de Pagamento\\ + inclui CU-13};
   \draw[line width=0.5pt] (a1) -- (n04);
   \draw[line width=0.5pt] (a0) -- (n05);
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n04) -- node[midway,fill=black!4,inner sep=0.8pt] (e0409) {\fontsize{4.8pt}{5pt}\selectfont \inc} (n09);
@@ -498,11 +507,11 @@
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n08) -- node[midway,fill=black!4,inner sep=0.8pt] (e0804) {\fontsize{4.8pt}{5pt}\selectfont \ext} (n04);
   \node[draw=black!70,fill=white,line width=0.4pt,inner sep=2pt,align=left,font=\fonteTela\fontsize{4.6pt}{5.2pt}\selectfont] (c08) at \pto{153}{212} {\{condição: pedido\\ ainda não enviado\}};
   \draw[dashed,line width=0.4pt] (c08) -- (e0804);
-  \pcu{283}{64.0}{146}{84.5}{Principal}{CU-04 Consultar Pedidos}
+  \pcu{285}{64.0}{144}{84.5}{Principal}{CU-04 Consultar Pedidos}
     {\textbf{Ator:} Cliente. \textbf{Pré:} ao menos um pedido.}
     {1. Autentica-se (CU-09).\par 2. Abre ``Meus Pedidos''.\par 3. Sistema lista os pedidos.\par 4. Abre um pedido.\par 5. Vê itens e histórico.}
     {\textbf{A1} Cancelar: CU-08.\par \textbf{E1} Pedido de outro cliente: negado.}
-  \pcu{283}{152.5}{146}{84.5}{Principal}{CU-05 Produtos e Estoque}
+  \pcu{285}{152.5}{144}{84.5}{Principal}{CU-05 Produtos e Estoque}
     {\textbf{Ator:} Administrador. \textbf{Pré:} conta de admin.}
     {1. Autentica-se (CU-09).\par 2. Cadastra ou edita produto.\par 3. Sistema valida e publica.\par 4. Ajusta o estoque.\par 5. Sistema atualiza.}
     {\textbf{A1 · A2} Inativar; nova categoria ou marca.\par \textbf{E1 · E2} Dados inválidos; estoque negativo.}
@@ -512,15 +521,15 @@
 \begin{frame}[plain]\begin{tela}
   \fundo{2.4}{ESPECIFICAÇÃO · CU-06}{CU-06: o administrador conduz o pedido}
     {Cada mudança de status avisa o cliente pelo CU-13 (Tabela 9)}
-  \fill[white] \pto{25}{64} rectangle \pto{275}{237};
-  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{275}{237};
+  \fill[white] \pto{25}{64} rectangle \pto{277}{237};
+  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{277}{237};
   \filldraw[fill=black!4,draw=black!55,line width=0.5pt] \pto{66}{69} rectangle \pto{237}{227};
   \node[inner sep=0pt] at \pto{151}{76} {\fontsize{5.4pt}{6pt}\selectfont\bfseries Site de Loja de Eletrônicos};
-  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1, com todos os relacionamentos dos casos em destaque};
-  \fill[white] \pto{233}{65} rectangle \pto{274}{107.40561622464898}; \draw[Borda,line width=0.4pt] \pto{233}{65} rectangle \pto{274}{107.40561622464898};
-  \node[anchor=north west,inner sep=0pt] at \pto{236}{67} {\includegraphics[width=36pt]{CU_CasosDeUso.pdf}};
-  \draw[Destaque!85!red,line width=0.8pt] \pto{237.24277869631192}{79.7577793801799} rectangle \pto{269.2488941311793}{86.43406464685306};
-  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{254.0}{100.40561622464898} {Figura 1};
+  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1. Em cinza, os relacionamentos com elementos fora do recorte};
+  \fill[white] \pto{241}{65} rectangle \pto{276}{102.0046801872075}; \draw[Borda,line width=0.4pt] \pto{241}{65} rectangle \pto{276}{102.0046801872075};
+  \node[anchor=north west,inner sep=0pt] at \pto{244}{67} {\includegraphics[width=30pt]{CU_CasosDeUso.pdf}};
+  \draw[Destaque!85!red,line width=0.8pt] \pto{245.03564891359326}{77.63148281681657} rectangle \pto{271.7074117759828}{83.19505387237754};
+  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{259.0}{95.0046801872075} {Figura 1};
   \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a0) at \pto{45}{150} {};
   \draw[line width=0.5pt] \pto{45}{143} circle (2.6pt) \pto{45}{145.6} -- \pto{45}{153} \pto{40}{148.2} -- \pto{50}{148.2} \pto{41}{159} -- \pto{45}{153} -- \pto{49}{159};
   \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{45}{161} {Administrador};
@@ -530,11 +539,14 @@
   \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a4) at \pto{257}{192} {};
   \draw[line width=0.5pt] \pto{257}{185} circle (2.6pt) \pto{257}{187.6} -- \pto{257}{195} \pto{252}{190.2} -- \pto{262}{190.2} \pto{253}{201} -- \pto{257}{195} -- \pto{261}{201};
   \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{257}{203} {Serviço\\ de E-mail\\ \guillemotleft sistema\guillemotright};
+  \node[anchor=north west,inner sep=0pt,align=flush left,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=52pt] at \pto{36}{175} {+ ligado a CU-05};
+  \node[anchor=north,inner sep=0pt,align=center,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=70pt] at \pto{205}{124} {+ incluído por CU-03, CU-04, CU-05};
+  \node[anchor=north,inner sep=0pt,align=center,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=70pt] at \pto{205}{207} {+ incluído por CU-08};
   \draw[line width=0.5pt] (a0) -- (n06);
   \draw[line width=0.5pt] (a4) -- (n13);
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n06) -- node[midway,fill=black!4,inner sep=0.8pt] (e0609) {\fontsize{4.8pt}{5pt}\selectfont \inc} (n09);
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n06) -- node[midway,fill=black!4,inner sep=0.8pt] (e0613) {\fontsize{4.8pt}{5pt}\selectfont \inc} (n13);
-  \pcu{283}{64.0}{146}{173.0}{Principal}{CU-06 Gerenciar Pedidos}
+  \pcu{285}{64.0}{144}{173.0}{Principal}{CU-06 Gerenciar Pedidos}
     {\textbf{Ator:} Administrador; E-mail pelo CU-13. \textbf{Pré:} ao menos um pedido.}
     {1. Autentica-se (CU-09).\par 2. Filtra os pedidos.\par 3. Sistema lista os pedidos.\par 4. Escolhe o novo status.\par 5. Sistema valida e atualiza.\par 6. Avisa o cliente (CU-13).}
     {\textbf{A1} Enviado: código de rastreio.\par \textbf{A2} Cancela com motivo.\par \textbf{E1 · E2} Mudança inválida; sem rastreio.}
@@ -544,15 +556,15 @@
 \begin{frame}[plain]\begin{tela}
   \fundo{2.4}{ESPECIFICAÇÃO · CU-07 · CU-08}{Filtrar produtos e cancelar pedidos}
     {As duas extensões do diagrama (Tabelas 10 e 11)}
-  \fill[white] \pto{25}{64} rectangle \pto{275}{237};
-  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{275}{237};
+  \fill[white] \pto{25}{64} rectangle \pto{277}{237};
+  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{277}{237};
   \filldraw[fill=black!4,draw=black!55,line width=0.5pt] \pto{66}{69} rectangle \pto{237}{227};
   \node[inner sep=0pt] at \pto{151}{76} {\fontsize{5.4pt}{6pt}\selectfont\bfseries Site de Loja de Eletrônicos};
-  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1, com todos os relacionamentos dos casos em destaque};
-  \fill[white] \pto{233}{65} rectangle \pto{274}{107.40561622464898}; \draw[Borda,line width=0.4pt] \pto{233}{65} rectangle \pto{274}{107.40561622464898};
-  \node[anchor=north west,inner sep=0pt] at \pto{236}{67} {\includegraphics[width=36pt]{CU_CasosDeUso.pdf}};
-  \draw[Destaque!85!red,line width=0.8pt] \pto{237.24277869631192}{68.15761379430333} rectangle \pto{270.3696830766746}{93.77523223984741};
-  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{254.0}{100.40561622464898} {Figura 1};
+  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1. Em cinza, os relacionamentos com elementos fora do recorte};
+  \fill[white] \pto{241}{65} rectangle \pto{276}{102.0046801872075}; \draw[Borda,line width=0.4pt] \pto{241}{65} rectangle \pto{276}{102.0046801872075};
+  \node[anchor=north west,inner sep=0pt] at \pto{244}{67} {\includegraphics[width=30pt]{CU_CasosDeUso.pdf}};
+  \draw[Destaque!85!red,line width=0.8pt] \pto{245.03564891359326}{67.96467816191945} rectangle \pto{272.64140256389555}{89.31269353320617};
+  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{259.0}{95.0046801872075} {Figura 1};
   \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a0) at \pto{45}{104} {};
   \draw[line width=0.5pt] \pto{45}{97} circle (2.6pt) \pto{45}{99.6} -- \pto{45}{107} \pto{40}{102.2} -- \pto{50}{102.2} \pto{41}{113} -- \pto{45}{107} -- \pto{49}{113};
   \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{45}{115} {Visitante};
@@ -570,6 +582,11 @@
   \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a8) at \pto{257}{196} {};
   \draw[line width=0.5pt] \pto{257}{189} circle (2.6pt) \pto{257}{191.6} -- \pto{257}{199} \pto{252}{194.2} -- \pto{262}{194.2} \pto{253}{205} -- \pto{257}{199} -- \pto{261}{205};
   \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{257}{207} {Serviço\\ de E-mail\\ \guillemotleft sistema\guillemotright};
+  \node[anchor=north west,inner sep=0pt,align=flush left,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=52pt] at \pto{36}{129} {+ ligado a CU-02, CU-12};
+  \node[anchor=north west,inner sep=0pt,align=flush left,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=52pt] at \pto{36}{194} {+ ligado a CU-03};
+  \node[anchor=north,inner sep=0pt,align=center,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=70pt] at \pto{101}{184} {+ inclui CU-09};
+  \node[anchor=north,inner sep=0pt,align=center,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=70pt] at \pto{205}{216} {+ incluído por CU-06};
+  \node[anchor=north east,inner sep=0pt,align=flush right,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=44pt] at \pto{275}{169} {+ ligado a CU-11};
   \draw[line width=0.5pt] \pto{37}{169} -- \pto{31}{169} -- \pto{31}{104} -- \pto{32}{104};
   \draw[line width=0.5pt] \pto{32}{101} -- \pto{38}{104} -- \pto{32}{107} -- cycle;
   \draw[line width=0.5pt] (a0) -- (n01);
@@ -583,11 +600,11 @@
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n08) -- node[midway,fill=black!4,inner sep=0.8pt] (e0804) {\fontsize{4.8pt}{5pt}\selectfont \ext} (n04);
   \node[draw=black!70,fill=white,line width=0.4pt,inner sep=2pt,align=left,font=\fonteTela\fontsize{4.6pt}{5.2pt}\selectfont] (c08) at \pto{129}{207} {\{condição: pedido\\ ainda não enviado\}};
   \draw[dashed,line width=0.4pt] (c08) -- (e0804);
-  \pcu{283}{64.0}{146}{80.5}{Apoio}{CU-07 Filtrar / Buscar}
+  \pcu{285}{64.0}{144}{80.5}{Apoio}{CU-07 Filtrar / Buscar}
     {\textbf{Ator:} Visitante. \textbf{Pré:} lista do CU-01.}
     {1. Escolhe filtros ou digita um termo.\par 2. Sistema aplica os filtros.\par 3. Lista atualizada.}
     {\textbf{A1} Sem resultado: limpar.\par \textbf{E1} Faixa de preço inválida.}
-  \pcu{283}{148.5}{146}{88.5}{Apoio}{CU-08 Cancelar Pedido}
+  \pcu{285}{148.5}{144}{88.5}{Apoio}{CU-08 Cancelar Pedido}
     {\textbf{Atores:} Cliente e Gateway. \textbf{Pré:} pedido ainda não enviado.}
     {1. Pede o cancelamento e o motivo.\par 2. Confirma.\par 3. Sistema cancela e devolve o estoque.\par 4. Avisa o cliente (CU-13).}
     {\textbf{A1 · A2} Já pago: estorno; desiste.\par \textbf{E1 · E2} Já enviado; estorno pendente.}
@@ -597,15 +614,15 @@
 \begin{frame}[plain]\begin{tela}
   \fundo{2.4}{ESPECIFICAÇÃO · CU-09 · CU-10}{Autenticar e calcular o frete}
     {O login reutilizado e o primeiro caso com sistema externo (Tabelas 12 e 13)}
-  \fill[white] \pto{25}{64} rectangle \pto{275}{237};
-  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{275}{237};
+  \fill[white] \pto{25}{64} rectangle \pto{277}{237};
+  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{277}{237};
   \filldraw[fill=black!4,draw=black!55,line width=0.5pt] \pto{66}{69} rectangle \pto{237}{227};
   \node[inner sep=0pt] at \pto{151}{76} {\fontsize{5.4pt}{6pt}\selectfont\bfseries Site de Loja de Eletrônicos};
-  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1, com todos os relacionamentos dos casos em destaque};
-  \fill[white] \pto{233}{65} rectangle \pto{274}{107.40561622464898}; \draw[Borda,line width=0.4pt] \pto{233}{65} rectangle \pto{274}{107.40561622464898};
-  \node[anchor=north west,inner sep=0pt] at \pto{236}{67} {\includegraphics[width=36pt]{CU_CasosDeUso.pdf}};
-  \draw[Destaque!85!red,line width=0.8pt] \pto{237.24277869631192}{79.7577793801799} rectangle \pto{269.2488941311793}{98.48254581092775};
-  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{254.0}{100.40561622464898} {Figura 1};
+  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1. Em cinza, os relacionamentos com elementos fora do recorte};
+  \fill[white] \pto{241}{65} rectangle \pto{276}{102.0046801872075}; \draw[Borda,line width=0.4pt] \pto{241}{65} rectangle \pto{276}{102.0046801872075};
+  \node[anchor=north west,inner sep=0pt] at \pto{244}{67} {\includegraphics[width=30pt]{CU_CasosDeUso.pdf}};
+  \draw[Destaque!85!red,line width=0.8pt] \pto{245.03564891359326}{77.63148281681657} rectangle \pto{271.7074117759828}{93.2354548424398};
+  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{259.0}{95.0046801872075} {Figura 1};
   \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a0) at \pto{45}{108} {};
   \draw[line width=0.5pt] \pto{45}{101} circle (2.6pt) \pto{45}{103.6} -- \pto{45}{111} \pto{40}{106.2} -- \pto{50}{106.2} \pto{41}{117} -- \pto{45}{111} -- \pto{49}{117};
   \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{45}{119} {Administrador};
@@ -621,6 +638,10 @@
   \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a8) at \pto{257}{200} {};
   \draw[line width=0.5pt] \pto{257}{193} circle (2.6pt) \pto{257}{195.6} -- \pto{257}{203} \pto{252}{198.2} -- \pto{262}{198.2} \pto{253}{209} -- \pto{257}{203} -- \pto{261}{209};
   \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{257}{211} {Serviço\\ de Frete\\ \guillemotleft sistema\guillemotright};
+  \node[anchor=north west,inner sep=0pt,align=flush left,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=52pt] at \pto{36}{209} {+ herda de Visitante};
+  \node[anchor=north,inner sep=0pt,align=center,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=70pt] at \pto{101}{144} {+ inclui CU-13};
+  \node[anchor=north,inner sep=0pt,align=center,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=70pt] at \pto{101}{181} {+ estendido por CU-08};
+  \node[anchor=north,inner sep=0pt,align=center,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=70pt] at \pto{101}{219} {+ inclui CU-11};
   \draw[line width=0.5pt] (a1) -- (n03);
   \draw[line width=0.5pt] (a1) -- (n04);
   \draw[line width=0.5pt] (a0) -- (n05);
@@ -631,11 +652,11 @@
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n05) -- node[midway,fill=black!4,inner sep=0.8pt] (e0509) {\fontsize{4.8pt}{5pt}\selectfont \inc} (n09);
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n06) -- node[midway,fill=black!4,inner sep=0.8pt] (e0609) {\fontsize{4.8pt}{5pt}\selectfont \inc} (n09);
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n03) -- node[midway,fill=black!4,inner sep=0.8pt] (e0310) {\fontsize{4.8pt}{5pt}\selectfont \inc} (n10);
-  \pcu{283}{64.0}{146}{88.5}{Apoio}{CU-09 Autenticar Usuário}
+  \pcu{285}{64.0}{144}{88.5}{Apoio}{CU-09 Autenticar Usuário}
     {\textbf{Atores:} Cliente e Administrador. \textbf{Pré:} conta cadastrada.}
     {1. Informa e-mail e senha.\par 2. Sistema valida.\par 3. Identifica o perfil e abre a sessão.\par 4. Volta ao ponto anterior.}
     {\textbf{A1} Sem conta: CU-12.\par \textbf{E1} Inválido: mensagem genérica.}
-  \pcu{283}{156.5}{146}{80.5}{Apoio}{CU-10 Calcular Frete}
+  \pcu{285}{156.5}{144}{80.5}{Apoio}{CU-10 Calcular Frete}
     {\textbf{Ator:} Serviço de Frete. \textbf{Pré:} CEP informado.}
     {1. Envia CEP, peso e medidas.\par 2. Serviço devolve as opções.\par 3. Exibe valor e prazo (CU-03).}
     {\textbf{E1} CEP inválido.\par \textbf{E2} Serviço fora do ar: não avança.}
@@ -645,15 +666,15 @@
 \begin{frame}[plain]\begin{tela}
   \fundo{2.4}{ESPECIFICAÇÃO · CU-11}{CU-11: o pagamento passa pelo gateway}
     {Cobrança, confirmação e prazo de Pix e boleto (Tabela 14)}
-  \fill[white] \pto{25}{64} rectangle \pto{275}{237};
-  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{275}{237};
+  \fill[white] \pto{25}{64} rectangle \pto{277}{237};
+  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{277}{237};
   \filldraw[fill=black!4,draw=black!55,line width=0.5pt] \pto{66}{69} rectangle \pto{237}{227};
   \node[inner sep=0pt] at \pto{151}{76} {\fontsize{5.4pt}{6pt}\selectfont\bfseries Site de Loja de Eletrônicos};
-  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1, com todos os relacionamentos dos casos em destaque};
-  \fill[white] \pto{233}{65} rectangle \pto{274}{107.40561622464898}; \draw[Borda,line width=0.4pt] \pto{233}{65} rectangle \pto{274}{107.40561622464898};
-  \node[anchor=north west,inner sep=0pt] at \pto{236}{67} {\includegraphics[width=36pt]{CU_CasosDeUso.pdf}};
-  \draw[Destaque!85!red,line width=0.8pt] \pto{237.24277869631192}{89.67676154781347} rectangle \pto{270.3696830766746}{94.16750837077078};
-  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{254.0}{100.40561622464898} {Figura 1};
+  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1. Em cinza, os relacionamentos com elementos fora do recorte};
+  \fill[white] \pto{241}{65} rectangle \pto{276}{102.0046801872075}; \draw[Borda,line width=0.4pt] \pto{241}{65} rectangle \pto{276}{102.0046801872075};
+  \node[anchor=north west,inner sep=0pt] at \pto{244}{67} {\includegraphics[width=30pt]{CU_CasosDeUso.pdf}};
+  \draw[Destaque!85!red,line width=0.8pt] \pto{245.03564891359326}{85.89730128984456} rectangle \pto{272.64140256389555}{89.63959030897564};
+  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{259.0}{95.0046801872075} {Figura 1};
   \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a0) at \pto{45}{150} {};
   \draw[line width=0.5pt] \pto{45}{143} circle (2.6pt) \pto{45}{145.6} -- \pto{45}{153} \pto{40}{148.2} -- \pto{50}{148.2} \pto{41}{159} -- \pto{45}{153} -- \pto{49}{159};
   \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{45}{161} {Cliente};
@@ -662,10 +683,13 @@
   \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a3) at \pto{257}{150} {};
   \draw[line width=0.5pt] \pto{257}{143} circle (2.6pt) \pto{257}{145.6} -- \pto{257}{153} \pto{252}{148.2} -- \pto{262}{148.2} \pto{253}{159} -- \pto{257}{153} -- \pto{261}{159};
   \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{257}{161} {Gateway de\\ Pagamento\\ \guillemotleft sistema\guillemotright};
+  \node[anchor=north west,inner sep=0pt,align=flush left,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=52pt] at \pto{36}{175} {+ herda de Visitante\\ + ligado a CU-04};
+  \node[anchor=north,inner sep=0pt,align=center,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=70pt] at \pto{101}{165} {+ inclui CU-09, CU-10};
+  \node[anchor=north east,inner sep=0pt,align=flush right,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=44pt] at \pto{275}{175} {+ ligado a CU-08};
   \draw[line width=0.5pt] (a0) -- (n03);
   \draw[line width=0.5pt] (a3) -- (n11);
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n03) -- node[midway,fill=black!4,inner sep=0.8pt] (e0311) {\fontsize{4.8pt}{5pt}\selectfont \inc} (n11);
-  \pcu{283}{64.0}{146}{173.0}{Apoio}{CU-11 Processar Pagamento}
+  \pcu{285}{64.0}{144}{173.0}{Apoio}{CU-11 Processar Pagamento}
     {\textbf{Ator:} Gateway de Pagamento. \textbf{Pré:} pedido criado.}
     {1. Envia a cobrança, sem guardar cartão.\par 2. Gateway aprova.\par 3. Sistema registra o resultado.\par 4. Pedido pago; estoque baixado.}
     {\textbf{A1} Pix ou boleto aguardam.\par \textbf{E1} Recusado: volta ao CU-03.\par \textbf{E2} Gateway fora: verificação.\par \textbf{E3} Prazo expira: cancela.}
@@ -675,34 +699,37 @@
 \begin{frame}[plain]\begin{tela}
   \fundo{2.4}{ESPECIFICAÇÃO · CU-12 · CU-13}{Cadastrar-se e avisar o cliente}
     {Como o Visitante vira Cliente, e como o cliente fica sabendo do pedido (Tabelas 15 e 16)}
-  \fill[white] \pto{25}{64} rectangle \pto{275}{237};
-  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{275}{237};
+  \fill[white] \pto{25}{64} rectangle \pto{277}{237};
+  \draw[Borda,line width=0.5pt] \pto{25}{64} rectangle \pto{277}{237};
   \filldraw[fill=black!4,draw=black!55,line width=0.5pt] \pto{66}{69} rectangle \pto{237}{227};
   \node[inner sep=0pt] at \pto{151}{76} {\fontsize{5.4pt}{6pt}\selectfont\bfseries Site de Loja de Eletrônicos};
-  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1, com todos os relacionamentos dos casos em destaque};
-  \fill[white] \pto{233}{65} rectangle \pto{274}{107.40561622464898}; \draw[Borda,line width=0.4pt] \pto{233}{65} rectangle \pto{274}{107.40561622464898};
-  \node[anchor=north west,inner sep=0pt] at \pto{236}{67} {\includegraphics[width=36pt]{CU_CasosDeUso.pdf}};
-  \draw[Destaque!85!red,line width=0.8pt] \pto{237.24277869631192}{72.27651316899863} rectangle \pto{269.2488941311793}{86.43406464685306};
-  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{254.0}{100.40561622464898} {Figura 1};
-  \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a0) at \pto{45}{100} {};
-  \draw[line width=0.5pt] \pto{45}{93} circle (2.6pt) \pto{45}{95.6} -- \pto{45}{103} \pto{40}{98.2} -- \pto{50}{98.2} \pto{41}{109} -- \pto{45}{103} -- \pto{49}{109};
-  \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{45}{111} {Visitante};
-  \node[ellipse,draw=Destaque!85!red,line width=1.4pt,fill=casoP,minimum width=58pt,minimum height=26pt,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.9pt}{5.6pt}\selectfont] (n12) at \pto{101}{100} {CU-12\\ Cadastrar-se};
-  \node[ellipse,draw=black!75,line width=0.5pt,fill=casoP,minimum width=58pt,minimum height=26pt,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.9pt}{5.6pt}\selectfont] (n06) at \pto{101}{152} {CU-06\\ Gerenciar Pedidos};
-  \node[ellipse,draw=black!75,line width=0.5pt,fill=casoA,minimum width=58pt,minimum height=26pt,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.9pt}{5.6pt}\selectfont] (n08) at \pto{101}{204} {CU-08\\ Cancelar Pedido};
-  \node[ellipse,draw=Destaque!85!red,line width=1.4pt,fill=casoA,minimum width=58pt,minimum height=26pt,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.9pt}{5.6pt}\selectfont] (n13) at \pto{205}{178} {CU-13\\ Notificar Cliente\\ por E-mail};
-  \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a5) at \pto{257}{178} {};
-  \draw[line width=0.5pt] \pto{257}{171} circle (2.6pt) \pto{257}{173.6} -- \pto{257}{181} \pto{252}{176.2} -- \pto{262}{176.2} \pto{253}{187} -- \pto{257}{181} -- \pto{261}{187};
-  \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{257}{189} {Serviço\\ de E-mail\\ \guillemotleft sistema\guillemotright};
+  \node[anchor=south west,inner sep=0pt,text=Cinza] at \pto{30}{235} {\fontsize{4.6pt}{5pt}\selectfont Visão parcial da Figura 1. Em cinza, os relacionamentos com elementos fora do recorte};
+  \fill[white] \pto{241}{65} rectangle \pto{276}{102.0046801872075}; \draw[Borda,line width=0.4pt] \pto{241}{65} rectangle \pto{276}{102.0046801872075};
+  \node[anchor=north west,inner sep=0pt] at \pto{244}{67} {\includegraphics[width=30pt]{CU_CasosDeUso.pdf}};
+  \draw[Destaque!85!red,line width=0.8pt] \pto{245.03564891359326}{71.39709430749886} rectangle \pto{271.7074117759828}{83.19505387237754};
+  \node[anchor=north,inner sep=0pt,text=Cinza,font=\fonteTela\fontsize{3.8pt}{4.2pt}\selectfont] at \pto{259.0}{95.0046801872075} {Figura 1};
+  \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a0) at \pto{45}{96} {};
+  \draw[line width=0.5pt] \pto{45}{89} circle (2.6pt) \pto{45}{91.6} -- \pto{45}{99} \pto{40}{94.2} -- \pto{50}{94.2} \pto{41}{105} -- \pto{45}{99} -- \pto{49}{105};
+  \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{45}{107} {Visitante};
+  \node[ellipse,draw=Destaque!85!red,line width=1.4pt,fill=casoP,minimum width=58pt,minimum height=26pt,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.9pt}{5.6pt}\selectfont] (n12) at \pto{101}{96} {CU-12\\ Cadastrar-se};
+  \node[ellipse,draw=black!75,line width=0.5pt,fill=casoP,minimum width=58pt,minimum height=26pt,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.9pt}{5.6pt}\selectfont] (n06) at \pto{101}{146} {CU-06\\ Gerenciar Pedidos};
+  \node[ellipse,draw=black!75,line width=0.5pt,fill=casoA,minimum width=58pt,minimum height=26pt,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.9pt}{5.6pt}\selectfont] (n08) at \pto{101}{192} {CU-08\\ Cancelar Pedido};
+  \node[ellipse,draw=Destaque!85!red,line width=1.4pt,fill=casoA,minimum width=58pt,minimum height=26pt,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.9pt}{5.6pt}\selectfont] (n13) at \pto{205}{169} {CU-13\\ Notificar Cliente\\ por E-mail};
+  \node[minimum width=12pt,minimum height=20pt,inner sep=0pt] (a5) at \pto{257}{169} {};
+  \draw[line width=0.5pt] \pto{257}{162} circle (2.6pt) \pto{257}{164.6} -- \pto{257}{172} \pto{252}{167.2} -- \pto{262}{167.2} \pto{253}{178} -- \pto{257}{172} -- \pto{261}{178};
+  \node[anchor=north,inner sep=0pt,align=center,font=\fonteTela\fontsize{4.8pt}{5.4pt}\selectfont] at \pto{257}{180} {Serviço\\ de E-mail\\ \guillemotleft sistema\guillemotright};
+  \node[anchor=north west,inner sep=0pt,align=flush left,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=52pt] at \pto{36}{121} {+ herdado por Cliente\\ + ligado a CU-01, CU-02};
+  \node[anchor=north,inner sep=0pt,align=center,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=70pt] at \pto{101}{161} {+ ligado a Administrador\\ + inclui CU-09};
+  \node[anchor=north,inner sep=0pt,align=center,text=black!55,font=\fonteTela\itshape\fontsize{3.9pt}{4.4pt}\selectfont,text width=70pt] at \pto{101}{207} {+ ligado a Gateway de Pagamento\\ + estende CU-04};
   \draw[line width=0.5pt] (a0) -- (n12);
   \draw[line width=0.5pt] (a5) -- (n13);
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n06) -- node[midway,fill=black!4,inner sep=0.8pt] (e0613) {\fontsize{4.8pt}{5pt}\selectfont \inc} (n13);
   \draw[dashed,-{Straight Barb[length=2.6pt,width=3.4pt]},line width=0.5pt] (n08) -- node[midway,fill=black!4,inner sep=0.8pt] (e0813) {\fontsize{4.8pt}{5pt}\selectfont \inc} (n13);
-  \pcu{283}{64.0}{146}{84.5}{Principal}{CU-12 Cadastrar-se}
+  \pcu{285}{64.0}{144}{84.5}{Principal}{CU-12 Cadastrar-se}
     {\textbf{Ator:} Visitante. \textbf{Pré:} nenhuma.}
     {1. Informa dados e senha.\par 2. Sistema valida.\par 3. Cria a conta e autentica.}
     {\textbf{E1} CPF ou e-mail já usado.\par \textbf{E2} Dados inválidos.}
-  \pcu{283}{152.5}{146}{84.5}{Apoio}{CU-13 Notificar Cliente por E-mail}
+  \pcu{285}{152.5}{144}{84.5}{Apoio}{CU-13 Notificar Cliente por E-mail}
     {\textbf{Ator:} Serviço de E-mail. \textbf{Pré:} status alterado.}
     {1. Monta a mensagem.\par 2. Envia ao serviço.\par 3. Serviço entrega.\par 4. Registra o envio.}
     {\textbf{E1} Falha: tenta de novo, sem desfazer.}
