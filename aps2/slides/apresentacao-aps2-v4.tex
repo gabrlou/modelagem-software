@@ -327,6 +327,17 @@
 
 % --- Carlos ---
 \begin{frame}[plain]\begin{tela}
+  \fundo{2.1}{LEITURA DO DIAGRAMA}{Como ler o diagrama de casos de uso}
+    {As formas e as linhas dão o significado; as cores só agrupam}
+  \linhasimb{80}{28}{fronteira.pdf}{Fronteira}{Retângulo com o nome do sistema: tudo o que está dentro é o que foi modelado.}
+  \linhasimb{112}{28}{ator.pdf}{Ator}{Boneco: usuário (principal) ou sistema externo, com {\guillemotleft}sistema{\guillemotright} (secundário).}
+  \linhasimb{144}{28}{caso_uso.pdf}{Caso de uso}{Elipse: azul para os 7 principais, amarelo para os 6 de apoio.}
+  \linhasimb{176}{24}{associacao.pdf}{Associação}{Linha contínua: liga cada ator aos casos de uso em que participa.}
+  \linhasimb{204}{24}{nota.pdf}{Nota}{Guarda a condição de cada \ext, ligada à seta por linha tracejada.}
+\end{tela}\end{frame}
+
+% --- Carlos ---
+\begin{frame}[plain]\begin{tela}
   \fundo{2.1}{ATORES}{Três usuários e três sistemas externos}
     {13 casos de uso: 7 principais (azul) e 6 de apoio (amarelo) --- Figura 1 e Tabela 1}
   \fill[white] \pto{25}{64} rectangle \pto{216.30155979202772}{237};
@@ -671,6 +682,17 @@
 
 % --- Luiz ---
 \begin{frame}[plain]\begin{tela}
+  \fundo{3.1}{LEITURA DO DIAGRAMA}{Como ler o diagrama de componentes}
+    {Cada símbolo tem um significado; as cores só identificam os pacotes}
+  \linhasimb{80}{28}{componente.pdf}{Componente}{Módulo do sistema, com o ícone de componente no canto.}
+  \linhasimb{112}{28}{interface_fornecida.pdf}{Interface fornecida}{Pirulito: o serviço que o componente oferece.}
+  \linhasimb{144}{28}{interface_requerida.pdf}{Interface requerida}{Soquete: o serviço de que o componente precisa.}
+  \linhasimb{176}{24}{porta.pdf}{Porta}{Quadrado na borda: HTTPS da API e webhook do pagamento.}
+  \linhasimb{204}{24}{dependencia.pdf}{Dependência}{Seta tracejada entre pacotes. Cores: Frontend azul, Backend verde, Integrações amarelo, Externos lilás, Dados rosa.}
+\end{tela}\end{frame}
+
+% --- Luiz ---
+\begin{frame}[plain]\begin{tela}
   \fundo{3.1}{PERCURSO DE UM PEDIDO}{Finalizar Pedido atravessa todas as camadas}
     {O CU-03 visto pelo diagrama de componentes}
   \fill[white] \pto{25}{64} rectangle \pto{337}{237};
@@ -741,21 +763,6 @@
   \pnum{268.9275418776782}{205.6}{160.0724581223218}{31.4}{5}{\textbf{Base:} saídas e a entrada \texttt{IPedidos}.}
 \end{tela}\end{frame}
 
-\section{Ferramenta e Lista de Símbolos}
-
-% --- Yury ---
-\begin{frame}[plain]\begin{tela}
-  \fundo{4}{FERRAMENTA}{Ferramenta, símbolos e o que foi entregue}
-    {Notação UML 2.5 e arquivos do draw.io (Capítulo 4)}
-  \cartao{25}{80}{128}{80}{Navy}{draw.io}{Os quatro diagramas estão no draw.io, com os símbolos da UML.}
-  \cartao{163}{80}{128}{80}{Navy}{Lista de símbolos}{Tabelas 22 e 23: cada símbolo desenhado na própria ferramenta, com o significado.}
-  \cartao{301}{80}{128}{80}{Navy}{Cores}{Só agrupam elementos; os diagramas continuam legíveis em preto e branco.}
-  \faixa{170}{28}{Destaque}{Documento de projeto}
-    {PDF com visão geral, 13 casos de uso especificados, diagrama geral, dois detalhes internos e dicionário de componentes.}
-  \faixa{202}{26}{Navy}{Arquivos-fonte}
-    {Os quatro diagramas em .drawio, editáveis, junto do PDF no arquivo de entrega.}
-\end{tela}\end{frame}
-
 % --- Yury ---
 \begin{frame}[plain]\begin{tela}
   \fundo{CONCLUSÃO}{COMO OS MODELOS SE CONECTAM}{Dois diagramas que contam a mesma história}
@@ -764,7 +771,7 @@
     {Os atores secundários do diagrama de casos de uso viram adaptadores; cada dependência entre componentes tem um motivo registrado.}
   \cartao{195}{80}{234}{46}{Principal}{Casos de uso}{O que o sistema faz e para quem, com as regras de cada fluxo nas 13 tabelas.}
   \cartao{195}{131}{234}{46}{PBack}{Componentes: geral}{Como o sistema é dividido em pacotes e como as partes se ligam por interfaces.}
-  \cartao{195}{182}{234}{46}{PFront}{Componentes: detalhes}{O interior do Frontend e do Backend, com as mesmas interfaces na borda.}
+  \cartao{195}{182}{234}{46}{PFront}{Componentes: detalhes}{O interior do Frontend e do Backend, com as mesmas interfaces na borda. Diagramas no draw.io, em UML 2.5; símbolos no capítulo 4.}
 \end{tela}\end{frame}
 
 \setLayout{blank}
@@ -795,17 +802,6 @@
   \cartao{25}{154}{128}{78}{Destaque}{Cartão, Pix ou boleto}{Sempre pelo gateway de pagamento.}
   \cartao{163}{154}{128}{78}{Destaque}{Só e-mail}{Único canal de aviso ao cliente.}
   \cartao{301}{154}{128}{78}{Destaque}{Prazo de pagamento}{Pedido não pago é cancelado após um prazo; o estoque volta.}
-\end{tela}\end{frame}
-
-% --- Carlos ---
-\begin{frame}[plain,noframenumbering]\begin{tela}
-  \fundo{2.1}{LEITURA DO DIAGRAMA}{Como ler o diagrama de casos de uso}
-    {As formas e as linhas dão o significado; as cores só agrupam}
-  \linhasimb{80}{28}{fronteira.pdf}{Fronteira}{Retângulo com o nome do sistema: tudo o que está dentro é o que foi modelado.}
-  \linhasimb{112}{28}{ator.pdf}{Ator}{Boneco: usuário (principal) ou sistema externo, com {\guillemotleft}sistema{\guillemotright} (secundário).}
-  \linhasimb{144}{28}{caso_uso.pdf}{Caso de uso}{Elipse: azul para os 7 principais, amarelo para os 6 de apoio.}
-  \linhasimb{176}{24}{associacao.pdf}{Associação}{Linha contínua: liga cada ator aos casos de uso em que participa.}
-  \linhasimb{204}{24}{nota.pdf}{Nota}{Guarda a condição de cada \ext, ligada à seta por linha tracejada.}
 \end{tela}\end{frame}
 
 % --- Gabriel ---
@@ -852,17 +848,6 @@
   \pcard{345}{64.0}{84}{55.0}{Navy}{Camadas}{Frontend, Backend, Integrações, Dados e Serviços Externos.}
   \pcard{345}{123.0}{84}{55.0}{PInt}{Adaptadores}{Trocar de serviço externo muda só o adaptador.}
   \pcard{345}{182.0}{84}{55.0}{PBack}{Dois níveis}{Geral e o detalhe do Frontend e do Backend.}
-\end{tela}\end{frame}
-
-% --- Luiz ---
-\begin{frame}[plain,noframenumbering]\begin{tela}
-  \fundo{3.1}{LEITURA DO DIAGRAMA}{Como ler o diagrama de componentes}
-    {Cada símbolo tem um significado; as cores só identificam os pacotes}
-  \linhasimb{80}{28}{componente.pdf}{Componente}{Módulo do sistema, com o ícone de componente no canto.}
-  \linhasimb{112}{28}{interface_fornecida.pdf}{Interface fornecida}{Pirulito: o serviço que o componente oferece.}
-  \linhasimb{144}{28}{interface_requerida.pdf}{Interface requerida}{Soquete: o serviço de que o componente precisa.}
-  \linhasimb{176}{24}{porta.pdf}{Porta}{Quadrado na borda: HTTPS da API e webhook do pagamento.}
-  \linhasimb{204}{24}{dependencia.pdf}{Dependência}{Seta tracejada entre pacotes. Cores: Frontend azul, Backend verde, Integrações amarelo, Externos lilás, Dados rosa.}
 \end{tela}\end{frame}
 
 % --- Luiz ---
