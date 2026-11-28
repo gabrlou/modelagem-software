@@ -2,7 +2,7 @@
 
 Site de Loja de Eletrônicos (E-commerce) · Grupo 4 · Modelagem de Software (UFG/INF)
 
-**Meta: 10min.** Os tempos são estimativas: ensaiem com cronômetro. Os números de slide são os do rodapé (os slides 2 e 15, em tela cheia, e as capas de seção não mostram o número, mas contam na sequência). Páginas e tabelas são as do documento.
+**Meta: 10min15.** Os tempos são estimativas: ensaiem com cronômetro. Os números de slide são os do rodapé (os slides 2, 15, 19 e 21, em tela cheia, e as capas de seção não mostram o número, mas contam na sequência). Páginas e tabelas são as do documento.
 
 | Quem | Slides | Tempo | Termina em |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Site de Loja de Eletrônicos (E-commerce) · Grupo 4 · Modelagem de Software (U
 | Gabriel | 6 a 9 | 1min55 | 4:10 |
 | Kayque | 10 a 14 | 1min55 | 6:05 |
 | Luiz | 15 a 18 | 2min | 8:05 |
-| Yury | 19 a 21 e encerramento | 2min | 10:05 |
+| Yury | 19 a 23 e encerramento | 2min10 | 10:15 |
 
 Cada troca de pessoa (5 segundos) está dentro do tempo de quem entra.
 
@@ -62,13 +62,15 @@ Estudar: CU-06 a CU-13 (p. 10 a 14), Tabelas 9 a 16.
 
 Estudar: 3, 3.1, 3.2 e 3.3 (p. 14 a 18), Tabelas 17 a 19.
 
-## Yury (2min)
+## Yury (2min10)
 
 | Slide | Tempo | Falar |
 |---|---|---|
-| 19 Frontend | 40s | Telas independentes; só a Comunicação com a API requer `IApi`. |
-| 20 Backend | 45s | Três camadas; as portas da borda são as mesmas do diagrama geral. |
-| 21 Dois diagramas, a mesma história | 25s | "Os casos de uso dizem o que o sistema faz; os componentes, onde isso acontece." Fechar: "os diagramas estão no draw.io, em UML 2.5, e a lista de símbolos está no capítulo 4 do documento." |
+| 19 Frontend (diagrama) | 10s | Mostrar o detalhe: "duas aplicações, cada uma com suas telas." |
+| 20 Frontend (explicação) | 30s | Telas independentes; só a Comunicação com a API requer `IApi`. |
+| 21 Backend (diagrama) | 10s | Mostrar o detalhe: "três camadas e as portas da borda." |
+| 22 Backend (explicação) | 35s | API, módulos e acesso a dados; as portas são as mesmas do diagrama geral. |
+| 23 Dois diagramas, a mesma história | 25s | "Os casos de uso dizem o que o sistema faz; os componentes, onde isso acontece." Fechar: "os diagramas estão no draw.io, em UML 2.5, e a lista de símbolos está no capítulo 4 do documento." |
 | Obrigado | 10s | Agradecer e abrir para perguntas. |
 
 Estudar: 3.4 e 3.5 (p. 18 a 21), Tabelas 20 e 21. Para perguntas sobre ferramenta, símbolos e requisitos: Cap. 4 (p. 21 e 22) e Apêndices A e B (p. 23 a 25).
@@ -77,8 +79,8 @@ Estudar: 3.4 e 3.5 (p. 18 a 21), Tabelas 20 e 21. Para perguntas sobre ferrament
 
 - Passou de 4:30 quando o Kayque começa: ele resume os slides 10 e 14 em uma frase cada.
 - Passou de 6:30 quando o Luiz começa: ele pula o slide 18.
-- Passou de 8:30 quando o Yury começa: ele resume o Frontend e o Backend em uma frase cada e vai à conclusão (21).
+- Passou de 8:30 quando o Yury começa: ele resume o Frontend e o Backend em uma frase cada e vai à conclusão (23).
 
 ## Reserva (depois do "Obrigado!", só para perguntas)
 
-Na ordem: premissas · quatro relacionamentos · status do pedido · cinco pacotes · dicionário (Backend e Integrações) · dependências · Frontend e Backend em tela cheia.
+Na ordem: premissas · quatro relacionamentos · status do pedido · cinco pacotes · dicionário (Backend e Integrações) · dependências.
