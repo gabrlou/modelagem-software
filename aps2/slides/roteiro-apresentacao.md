@@ -2,7 +2,7 @@
 
 Site de Loja de Eletrônicos (E-commerce) · Grupo 4 · Modelagem de Software (UFG/INF)
 
-**Meta: 10min.** Os tempos são estimativas: ensaiem com cronômetro. Os números de slide são os do rodapé (os slides 2 e 14, em tela cheia, e as capas de seção não mostram o número). Páginas e tabelas são as do documento.
+**Meta: 10min15.** Os tempos são estimativas: ensaiem com cronômetro. Os números de slide são os do rodapé (os slides 2 e 14, em tela cheia, e as capas de seção não mostram o número). Páginas e tabelas são as do documento.
 
 | Quem | Slides | Tempo | Termina em |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Site de Loja de Eletrônicos (E-commerce) · Grupo 4 · Modelagem de Software (U
 | Gabriel | 5 a 8 | 1min55 | 4:05 |
 | Kayque | 9 a 13 | 1min55 | 6:05 |
 | Luiz | 14 a 16 | 1min50 | 8:00 |
-| Yury | 17 a 19 e encerramento | 2min | 10:00 |
+| Yury | 17 a 20 e encerramento | 2min15 | 10:15 |
 
 Cada troca de pessoa conta 5 segundos.
 
@@ -60,22 +60,23 @@ Estudar: CU-06 a CU-13 (p. 10 a 14), Tabelas 9 a 16.
 
 Estudar: 3, 3.1, 3.2 e 3.3 (p. 14 a 18), Tabelas 17 a 19.
 
-## Yury (2min)
+## Yury (2min15)
 
 | Slide | Tempo | Falar |
 |---|---|---|
 | 17 Frontend | 40s | Telas independentes; só a Comunicação com a API requer `IApi`. |
 | 18 Backend | 45s | Três camadas; as portas da borda são as mesmas do diagrama geral. |
-| 19 Dois diagramas, a mesma história | 25s | "Os casos de uso dizem o que o sistema faz; os componentes, onde isso acontece. Cada caso de uso tem seu lugar na arquitetura." |
+| 19 Ferramenta, símbolos e o que foi entregue | 15s | Diagramas no draw.io, em UML 2.5; símbolos nas Tabelas 22 e 23; entregamos o PDF e os quatro arquivos `.drawio`. |
+| 20 Dois diagramas, a mesma história | 25s | "Os casos de uso dizem o que o sistema faz; os componentes, onde isso acontece. Cada caso de uso tem seu lugar na arquitetura." |
 | Obrigado | 10s | Agradecer e abrir para perguntas. |
 
-Estudar: 3.4 e 3.5 (p. 18 a 21), Tabelas 20 e 21. Para perguntas sobre ferramenta, símbolos e requisitos: Cap. 4 (p. 21 e 22) e Apêndices A e B (p. 23 a 25).
+Estudar: 3.4 e 3.5 (p. 18 a 21), Cap. 4 (p. 21 e 22), Tabelas 20 a 23. Para perguntas sobre requisitos: Apêndices A e B (p. 23 a 25).
 
 ## Se atrasar
 
 - Passou de 4:30 quando o Kayque começa: ele resume os slides 9 e 13 em uma frase cada.
 - Passou de 6:30 quando o Luiz começa: ele pula o slide 16.
-- Passou de 8:30 quando o Yury começa: ele resume o Frontend e o Backend em uma frase cada e vai à conclusão (19).
+- Passou de 8:30 quando o Yury começa: ele resume o Frontend e o Backend em uma frase cada, pula o 19 e vai à conclusão (20).
 
 ## Reserva (depois do "Obrigado!", só para perguntas)
 
