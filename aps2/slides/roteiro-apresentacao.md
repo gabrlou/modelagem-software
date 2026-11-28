@@ -16,7 +16,7 @@ Cada troca de pessoa (5 segundos) está dentro do tempo de quem entra.
 
 **Regra de ouro:** não leiam os passos na tela. Em cada caso de uso, digam só a ideia em destaque abaixo.
 
-**Frase obrigatória (Gabriel, no slide 7, ao abrir o primeiro caso de uso):** "Nos próximos slides, cada caso de uso aparece ampliado a partir da Figura 1 do documento. A miniatura no canto mostra de onde vem o trecho, e os relacionamentos são os mesmos do diagrama completo." Se o professor perguntar por que não está no documento: "é a mesma Figura 1, só ampliada; nenhum relacionamento foi acrescentado."
+**Frase obrigatória (Gabriel, no slide 7, ao abrir o primeiro caso de uso):** "Nos próximos slides, cada caso de uso aparece ampliado a partir da Figura 1 do documento. A miniatura no canto mostra de onde vem o trecho. O asterisco marca um caso que tem outros relacionamentos na Figura 1, e a frase embaixo diz quais." Se o professor perguntar por que não está no documento: "é a mesma Figura 1, só ampliada; nenhum relacionamento foi acrescentado."
 
 
 ## Carlos (2min15)
