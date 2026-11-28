@@ -2,19 +2,22 @@
 
 Site de Loja de Eletrônicos (E-commerce) · Grupo 4 · Modelagem de Software (UFG/INF)
 
-**Meta: 10min30.** Os tempos são estimativas: ensaiem com cronômetro. Os números de slide são os do rodapé (os slides 2, 15, 19 e 21, em tela cheia, e as capas de seção não mostram o número, mas contam na sequência). Páginas e tabelas são as do documento.
+**Meta: 10min35.** Os tempos são estimativas: ensaiem com cronômetro. Os números de slide são os do rodapé (os slides 2, 15, 19 e 21, em tela cheia, e as capas de seção não mostram o número, mas contam na sequência). Páginas e tabelas são as do documento.
 
 | Quem | Slides | Tempo | Termina em |
 |---|---|---|---|
 | Carlos | 1 a 5 | 2min15 | 2:15 |
-| Gabriel | 6 a 9 | 1min55 | 4:10 |
-| Kayque | 10 a 14 | 1min55 | 6:05 |
-| Luiz | 15 a 18 | 2min | 8:05 |
-| Yury | 19 a 24 e encerramento | 2min25 | 10:30 |
+| Gabriel | 6 a 9 | 2min | 4:15 |
+| Kayque | 10 a 14 | 1min55 | 6:10 |
+| Luiz | 15 a 18 | 2min | 8:10 |
+| Yury | 19 a 24 e encerramento | 2min25 | 10:35 |
 
 Cada troca de pessoa (5 segundos) está dentro do tempo de quem entra.
 
 **Regra de ouro:** não leiam os passos na tela. Em cada caso de uso, digam só a ideia em destaque abaixo.
+
+**Frase obrigatória (Gabriel, no slide 7, ao abrir o primeiro caso de uso):** "Nos próximos slides, cada caso de uso aparece ampliado a partir da Figura 1 do documento. A miniatura no canto mostra de onde vem o trecho, e os relacionamentos são os mesmos do diagrama completo." Se o professor perguntar por que não está no documento: "é a mesma Figura 1, só ampliada; nenhum relacionamento foi acrescentado."
+
 
 ## Carlos (2min15)
 
@@ -28,12 +31,12 @@ Cada troca de pessoa (5 segundos) está dentro do tempo de quem entra.
 
 Estudar: 1 (p. 3 e 4), 2.1 (p. 4 e 5), 2.2 (p. 5 e 6), Tabela 1.
 
-## Gabriel (1min55)
+## Gabriel (2min)
 
 | Slide | Tempo | Falar |
 |---|---|---|
 | 6 Relacionamentos | 30s | «include» sempre acontece; «extend» depende da condição. Explicar o sentido das setas. |
-| 7 CU-01 e CU-02 | 25s | O visitante navega e monta o carrinho sem conta. "Os 13 casos seguem este modelo de especificação." |
+| 7 CU-01 e CU-02 | 30s | Dizer a frase obrigatória acima (5s). O visitante navega e monta o carrinho sem conta. "Os 13 casos seguem este modelo de especificação." |
 | 8 CU-03 | 35s | Só existe pedido com login, frete e pagamento: três «include». |
 | 9 CU-04 e CU-05 | 25s | O cliente só vê os próprios pedidos; o administrador cuida de produtos e estoque. |
 
