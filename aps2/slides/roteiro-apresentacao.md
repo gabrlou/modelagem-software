@@ -158,9 +158,37 @@ Se o professor perguntar sobre um desses assuntos, voltem ao slide correspondent
 
 ## Perguntas prováveis
 
+### Gerais
+
 - **Por que 13 casos de uso, se o ideal seria poucos?** São 7 principais e 6 de apoio. Os de apoio (Autenticar, Calcular Frete, Processar Pagamento, Notificar e os dois «extend») são partes reutilizadas pelos principais, e por isso aparecem como «include» e «extend» e com os sistemas externos.
 - **Por que Cancelar é «extend» e não um caso próprio?** O cancelamento só começa a partir da consulta de pedidos e só vale se o pedido ainda não foi enviado. O caso base, Consultar Pedidos, funciona sem ele.
 - **Por que só dois detalhes internos (Frontend e Backend)?** São os que têm um nível interno que o diagrama geral não mostra. Integrações e Dados são componentes simples, e os Serviços Externos são sistemas de terceiros.
 - **Frontend e Backend são pacote ou componente?** No diagrama geral são pacotes, porque agrupam componentes. Nos detalhes são desenhados como componentes, para mostrar as interfaces e as portas da borda.
 - **Por que os slides mostram o diagrama ampliado e não a Figura 1 inteira?** É a mesma Figura 1, ampliada; nenhum relacionamento foi acrescentado. A miniatura marca de onde vem o trecho, e o asterisco lista o que ficou fora do recorte.
 - **Como os diagramas foram feitos?** No draw.io, em UML 2.5. Os arquivos .drawio estão na entrega. (Respondam o que for verdade para o grupo sobre o uso de ferramentas de apoio.)
+
+### Casos de uso
+
+- **Por que Calcular Frete e Processar Pagamento são casos de uso, se o usuário não os “executa”?** São casos de apoio: partes reutilizadas pelo CU-03, e é neles que os sistemas externos participam. Por isso aparecem como «include», com o Serviço de Frete e o Gateway de Pagamento como atores.
+- **Por que Autenticar Usuário é «include» e não «extend»?** Porque é obrigatório: sem login não há finalização, consulta de pedidos nem área administrativa. O «extend» é para fluxo condicional.
+- **O Cliente herda do Visitante. Então herda também o Cadastrar-se?** Herda a navegação e o carrinho. O cadastro só faz sentido para quem ainda não tem conta; no diagrama, ele é associado só ao Visitante (CU-12).
+- **Por que o Gateway de Pagamento aparece no cancelamento (CU-08)?** Porque, se o pedido já foi pago, o cancelamento pede o estorno ao gateway.
+- **O cancelamento automático por prazo é um caso de uso?** Não. É uma regra do pagamento (fluxo E3 do CU-11) e uma premissa, e não tem ator humano.
+
+### Arquitetura
+
+- **O adaptador de pagamento chama o Pedidos? Isso não cria dependência circular?** É a única chamada em sentido contrário: o gateway avisa o adaptador pelo webhook, e o adaptador repassa ao Pedidos por IPedidos. Sem isso, ninguém marcaria o pedido como pago.
+- **Se o gateway cair, o que acontece?** O RNF-05 diz que falha em serviço externo não derruba o sistema. No CU-11, o pedido fica aguardando verificação, sem cobrança duplicada.
+- **Como trocar de gateway?** Só o adaptador de pagamento muda; os módulos conhecem apenas IPagamento (RNF-06).
+- **Que estilo de arquitetura é esse?** Uma aplicação web em camadas, com o Backend dividido em módulos. O documento não usa o nome “monólito modular”, então digam com as suas palavras.
+- **O Pedidos requer seis interfaces. Isso não é acoplamento demais?** Ele coordena a finalização do pedido (carrinho, estoque, frete, pagamento e notificação), por isso depende de todos. É uma escolha consciente.
+
+### Requisitos e segurança
+
+- **Como os requisitos não funcionais aparecem nos diagramas?** Em partes: a Segurança e Perfis atende o controle por perfil, a porta HTTPS atende a comunicação segura e os adaptadores atendem a troca de serviços. O documento não traz uma tabela ligando cada RNF a um componente: se perguntarem, admitam isso e expliquem esses três.
+- **E se dois clientes tentarem comprar o último item?** O estoque é reservado ao criar o pedido e baixado quando o pagamento é aprovado (RN-04). O tratamento de concorrência não foi detalhado, então a resposta é que isso ficaria para a implementação.
+
+### Escopo
+
+- **Por que não há recuperação de senha, perfil do cliente ou avaliações?** Ficaram fora por escolha, para manter o modelo simples e dentro do tema. O capítulo 1.2 lista o que ficou de fora.
+
